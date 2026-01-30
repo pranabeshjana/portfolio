@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pranabesh Jana | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+    <h1 class="logo">PORTFOLIO</h1>
+  </div>
+
+  <ul class="nav-center">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button id="theme-toggle" class="theme-btn">
+      🌙
+    </button>
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<section id="home" class="hero-advanced hero-center">
+  
+  <div class="hero-image-top">
+    <img src="assets/profile/me.jpeg" alt="Pranabesh Jana">
+  </div>
+
+  <span class="hello">👋 Hello, I'm</span>
+
+  <h2 class="hero-name">PRANABESH JANA</h2>
+
+  <h3 class="hero-role">
+    Flutter Developer | Firebase | REST APIs
+  </h3>
+
+  <p class="hero-quote">
+    "Building clean, scalable, and impactful mobile applications."
+  </p>
+
+  <p class="hero-desc">
+    Passionate IT undergraduate focused on Flutter, Firebase, and modern
+    app development with a strong problem-solving mindset.
+  </p>
+
+</section>
+
+<!-- SOCIAL_LINKS -->
+
+<section class="social-section">
+  <div class="social-container">
+
+    <a href="https://www.linkedin.com/in/pranabesh-jana471"
+       target="_blank"
+       class="social-card">
+      <img src="assets/social/linkedin.png" alt="LinkedIn">
+      <span>LinkedIn</span>
+    </a>
+
+    <a href="https://github.com/pranabeshjana"
+       target="_blank"
+       class="social-card">
+      <img src="assets/social/github.png" alt="GitHub">
+      <span>GitHub</span>
+    </a>
+
+    <a href="https://leetcode.com/u/pranabesh_it-471/"
+       target="_blank"
+       class="social-card">
+      <img src="assets/social/leetcode.png" alt="LeetCode">
+      <span>LeetCode</span>
+    </a>
+
+  </div>
+</section>
+
+
+
+
+<!-- ABOUT -->
+<section id="about" class="about-cards">
+  <div class="about-card" data-aos="fade-up">
+    <h4>Who I Am</h4>
+    <p>
+      I'm Pranabesh Jana, a B.Tech IT student with strong foundations
+      in Flutter, Firebase, and mobile application development.
+    </p>
+  </div>
+
+  <div class="about-card" data-aos="fade-up" data-aos-delay="150">
+    <h4>My Journey</h4>
+    <p>
+      What started as curiosity for mobile apps evolved into building
+      real-world Flutter applications using REST APIs and Firebase.
+    </p>
+  </div>
+
+  <div class="about-card" data-aos="fade-up" data-aos-delay="300">
+    <h4>My Vision</h4>
+    <p>
+      To create high-quality, user-centric mobile applications
+      that solve real problems and create meaningful impact.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h3 data-aos="fade-up">Skills</h3>
+
+  <div class="skills-container">
+    <div class="skill-box" data-aos="zoom-in">
+      <img src="assets/skill/flutter.png">
+      <span>Flutter</span>
+    </div>
+    <div class="skill-box" data-aos="zoom-in">
+      <img src="assets/skill/firebase.png">
+      <span>Firebase</span>
+    </div>
+    <div class="skill-box" data-aos="zoom-in">
+      <img src="assets/skill/java.png">
+      <span>Java</span>
+    </div>
+    <div class="skill-box" data-aos="zoom-in">
+      <img src="assets/skill/python.png">
+      <span>Python</span>
+    </div>
+    <div class="skill-box" data-aos="zoom-in">
+      <img src="assets/skill/git.png">
+      <span>Git</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h3 data-aos="fade-up">Projects</h3>
+  <div id="projects-container"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section alt">
+  <h3 data-aos="fade-up">Contact Me</h3>
+
+  <form id="contact-form" data-aos="fade-up">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <input type="text" name="phone" placeholder="Phone (optional)" />
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Pranabesh Jana
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+
+
+
+[
+  {
+    "title": "Weather App",
+    "description": "Real-time Flutter weather app using OpenWeatherMap API with city-based search and hourly forecasts.",
+    "tech": ["Flutter", "REST API", "JSON"],
+    "logo": "assets/projects/weather.jpeg",
+    "github": "https://github.com/pranabeshjana/weather_app",
+    "live": "#"
+  },
+  {
+    "title": "Currency Converter",
+    "description": "Responsive Flutter currency converter with clean UI and real-time conversion logic.",
+    "tech": ["Flutter", "UI/UX"],
+    "logo": "assets/projects/currency.png",
+    "github": "https://github.com/pranabeshjana/currency_convert_repo",
+    "live": "#"
+  }
+]
+
