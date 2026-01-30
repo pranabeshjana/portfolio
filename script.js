@@ -23,13 +23,17 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* AOS */
+  /* =========================
+     AOS ANIMATION
+  ========================= */
   AOS.init({
     duration: 900,
     once: true
   });
 
-  /* PROJECTS JSON */
+  /* =========================
+     PROJECTS JSON LOAD
+  ========================= */
   fetch("projects.json")
     .then(res => res.json())
     .then(projects => {
@@ -41,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
         card.setAttribute("data-aos", "fade-up");
 
         card.innerHTML = `
-          <img src="${p.logo}" class="project-logo">
+          <img src="${p.logo}" class="project-logo" alt="${p.title}">
           <div>
             <h4>${p.title}</h4>
             <p>${p.description}</p>
@@ -57,14 +61,33 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       AOS.refresh();
-    });
+    })
+    .catch(err => console.error("Projects load error:", err));
 
-  /* MOBILE MENU */
+  /* =========================
+     CLASSY MOBILE MENU
+  ========================= */
   const menuBtn = document.getElementById("menu-btn");
   const navMenu = document.getElementById("nav-menu");
 
-  menuBtn.addEventListener("click", () => {
+  // Toggle menu
+  menuBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
     navMenu.classList.toggle("show");
+  });
+
+  // Close menu when clicking a link
+  document.querySelectorAll("#nav-menu a").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("show");
+    });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener("click", (e) => {
+    if (!navMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+      navMenu.classList.remove("show");
+    }
   });
 
 });

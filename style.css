@@ -406,7 +406,7 @@ footer {
 }
 
 /* =========================
-   HAMBURGER MENU
+   HAMBURGER MENU (CLASSY)
 ========================= */
 .menu-btn {
   display: none;
@@ -426,24 +426,37 @@ footer {
 
   .nav-center {
     position: absolute;
-    top: 70px;
-    left: 0;
-    right: 0;
+    top: 75px;
+    left: 50%;
+    transform: translate(-50%, -20px);
+    
+    width: 85%;
+    max-width: 320px;
 
-    display: flex;              /* ✅ THIS WAS MISSING */
+    display: flex;
     flex-direction: column;
-    gap: 18px;
-    padding: 25px 0;
+    gap: 16px;
+    padding: 20px;
 
-    background: rgba(10, 25, 47, 0.95);
-    backdrop-filter: blur(12px);
+    background: rgba(17, 34, 64, 0.95);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
 
-    transform: translateY(-120%);
-    transition: transform 0.3s ease;
-    z-index: 99;
+    opacity: 0;
+    pointer-events: none;
+
+    transition: all 0.3s ease;
+    z-index: 999;
   }
 
   .nav-center.show {
-    transform: translateY(0);
+    opacity: 1;
+    transform: translate(-50%, 0);
+    pointer-events: auto;
+  }
+
+  .nav-center li {
+    text-align: center;
   }
 }
