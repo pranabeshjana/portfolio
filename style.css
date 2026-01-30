@@ -405,7 +405,6 @@ footer {
   }
 }
 
-
 /* =========================
    HAMBURGER MENU
 ========================= */
@@ -431,6 +430,7 @@ footer {
     left: 0;
     right: 0;
 
+    display: flex;              /* ✅ THIS WAS MISSING */
     flex-direction: column;
     gap: 18px;
     padding: 25px 0;
@@ -440,6 +440,7 @@ footer {
 
     transform: translateY(-120%);
     transition: transform 0.3s ease;
+    z-index: 99;
   }
 
   .nav-center.show {
