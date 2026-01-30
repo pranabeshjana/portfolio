@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <title>Pranabesh Jana | Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon/logo.png">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css" />
 
   <!-- AOS -->
@@ -22,7 +27,7 @@
     <h1 class="logo">PORTFOLIO</h1>
   </div>
 
-  <ul class="nav-center">
+  <ul class="nav-center" id="nav-menu">
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
@@ -31,16 +36,13 @@
   </ul>
 
   <div class="nav-right">
-    <button id="theme-toggle" class="theme-btn">
-      🌙
-    </button>
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+    <button id="menu-btn" class="menu-btn">☰</button>
   </div>
 </nav>
 
-
 <!-- HERO -->
 <section id="home" class="hero-advanced hero-center">
-  
   <div class="hero-image-top">
     <img src="assets/profile/me.jpeg" alt="Pranabesh Jana">
   </div>
@@ -61,40 +63,29 @@
     Passionate IT undergraduate focused on Flutter, Firebase, and modern
     app development with a strong problem-solving mindset.
   </p>
-
 </section>
 
-<!-- SOCIAL_LINKS -->
-
+<!-- SOCIAL LINKS -->
 <section class="social-section">
   <div class="social-container">
 
-    <a href="https://www.linkedin.com/in/pranabesh-jana471"
-       target="_blank"
-       class="social-card">
-      <img src="assets/social/linkedin.png" alt="LinkedIn">
+    <a href="https://www.linkedin.com/in/pranabesh-jana471" target="_blank" class="social-card">
+      <img src="assets/social/linkedin.png">
       <span>LinkedIn</span>
     </a>
 
-    <a href="https://github.com/pranabeshjana"
-       target="_blank"
-       class="social-card">
-      <img src="assets/social/github.png" alt="GitHub">
+    <a href="https://github.com/pranabeshjana" target="_blank" class="social-card">
+      <img src="assets/social/github.png">
       <span>GitHub</span>
     </a>
 
-    <a href="https://leetcode.com/u/pranabesh_it-471/"
-       target="_blank"
-       class="social-card">
-      <img src="assets/social/leetcode.png" alt="LeetCode">
+    <a href="https://leetcode.com/u/pranabesh_it-471/" target="_blank" class="social-card">
+      <img src="assets/social/leetcode.png">
       <span>LeetCode</span>
     </a>
 
   </div>
 </section>
-
-
-
 
 <!-- ABOUT -->
 <section id="about" class="about-cards">
@@ -162,9 +153,9 @@
   <h3 data-aos="fade-up">Contact Me</h3>
 
   <form id="contact-form" data-aos="fade-up">
-    <input type="text" name="name" placeholder="Your Name" required />
-    <input type="email" name="email" placeholder="Your Email" required />
-    <input type="text" name="phone" placeholder="Phone (optional)" />
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone (optional)">
     <textarea name="message" placeholder="Your Message" required></textarea>
     <button type="submit" class="btn">Send Message</button>
   </form>

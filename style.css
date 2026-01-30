@@ -159,7 +159,50 @@ body {
 
 .hero-desc {
   max-width: 720px;
+}
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+.social-section {
+  padding: 20px 20px 60px;
+}
+
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 14px;
+  text-decoration: none;
   color: var(--text);
+
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.08),
+    rgba(255,255,255,0.02)
+  );
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+.social-card img {
+  width: 22px;
+  height: 22px;
 }
 
 /* =========================
@@ -187,7 +230,7 @@ body {
 ========================= */
 .about-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
   gap: 30px;
   padding: 80px 40px;
   max-width: 1200px;
@@ -216,7 +259,7 @@ body {
 ========================= */
 .skills-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
   gap: 25px;
 }
 
@@ -239,10 +282,6 @@ body {
 .skill-box img {
   width: 45px;
   margin-bottom: 10px;
-}
-
-.skill-box span {
-  font-weight: 500;
 }
 
 /* =========================
@@ -320,17 +359,24 @@ footer {
 /* =========================
    RESPONSIVE
 ========================= */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .navbar {
+    grid-template-columns: 1fr auto;
     padding: 16px 25px;
   }
 
   .nav-center {
-    gap: 20px;
+    gap: 22px;
   }
 
   .hero-name {
-    font-size: 2.6rem;
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 650px) {
+  .nav-center {
+    display: none;
   }
 
   .hero-image-top img {
@@ -338,56 +384,65 @@ footer {
     height: 180px;
   }
 
-  .section {
-    padding: 60px 25px;
+  .hero-name {
+    font-size: 2.3rem;
   }
 }
+
+@media (max-width: 480px) {
+  .social-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-card {
+    width: 90%;
+    justify-content: center;
+  }
+
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
 /* =========================
-   SOCIAL LINKS SECTION
+   HAMBURGER MENU
 ========================= */
-.social-section {
-  padding: 20px 20px 60px;
-}
-
-.social-container {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-
-.social-card {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 22px;
-  border-radius: 14px;
-  text-decoration: none;
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 22px;
   color: var(--text);
-
-  background: linear-gradient(
-    145deg,
-    rgba(255,255,255,0.08),
-    rgba(255,255,255,0.02)
-  );
-  backdrop-filter: blur(10px);
-
-  border: 1px solid rgba(255,255,255,0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  margin-left: 12px;
 }
 
-.social-card img {
-  width: 22px;
-  height: 22px;
-}
+/* MOBILE MENU STYLE */
+@media (max-width: 650px) {
+  .menu-btn {
+    display: block;
+  }
 
-.social-card span {
-  font-weight: 500;
-  letter-spacing: 0.5px;
-}
+  .nav-center {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
 
-/* Hover effect */
-.social-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    flex-direction: column;
+    gap: 18px;
+    padding: 25px 0;
+
+    background: rgba(10, 25, 47, 0.95);
+    backdrop-filter: blur(12px);
+
+    transform: translateY(-120%);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-center.show {
+    transform: translateY(0);
+  }
 }
